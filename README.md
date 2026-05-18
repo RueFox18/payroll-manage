@@ -1,22 +1,17 @@
-# Soroban Project
+# Soroban Payroll App
 
-## Project Structure
+## Project Description
+A decentralized payroll management application built on the Stellar network using Soroban smart contracts. This application provides a seamless bridge between a modern administrative dashboard and a secure, blockchain-based backend, allowing organizations to manage employee roster operations with transparency and efficiency.
 
-This repository uses the recommended structure for a Soroban project:
+## Project Vision
+To revolutionize traditional payroll systems by leveraging the speed, security, and extremely low transaction fees of the Stellar network. We aim to empower businesses with an immutable, borderless, and decentralized salary management tool that eliminates intermediaries and ensures verifiable employee compensation records.
 
-```text
-.
-├── contracts
-│   └── hello_world
-│       ├── src
-│       │   ├── lib.rs
-│       │   └── test.rs
-│       └── Cargo.toml
-├── Cargo.toml
-└── README.md
-```
+## List of Project Features
+- **Employee Onboarding (Create):** Securely add new employee records and salary details to the decentralized payroll.
+- **Record Retrieval (Read):** Fetch and display current employee details directly from the blockchain.
+- **Salary Adjustments (Update):** Update compensation packages or employee information immutably.
+- **Offboarding (Delete):** Remove employee profiles from the active payroll system.
+- **Admin Dashboard:** A sleek, user-friendly frontend interface built with modern web technologies to monitor and execute smart contract transactions.
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+## Smart Contract ID
+**Testnet Contract ID:** `[CBRFSK3UR4XGXEQ6RGLUY6LWIVXMNGLSXCWU5P3TBJKCEC5FDQZ7JLBA]` 
